@@ -23,6 +23,10 @@ My focus is on demonstrating how I approach security problems, evaluate evidence
 | [Metrics](07-metrics/) | Performance tracking, role scorecards, and continuous improvement. |
 | [Lab](08-lab/) | Technical exercises, queries, and documented training environments. |
 
+## Projects
+
+- [MyDFIR 30-Day Microsoft SOC Analyst Challenge](08-lab/microsoft-soc-analyst-challenge/README.md) — In progress
+
 ## What This Portfolio Demonstrates
 
 - Structured analytical thinking
