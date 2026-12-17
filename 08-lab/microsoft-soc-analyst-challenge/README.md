@@ -23,7 +23,27 @@
 - **What I would do in a SOC:** Check the workspace schema and spot-check
   raw events before relying on the query's counts for a triage decision.
 
-## Screenshots and Dashboards
+## Email Security Policies
+
+### Day 12 — Safe Links Policy
+
+I configured a Safe Links policy with click tracking enabled and blocked
+users from continuing to URLs identified as malicious. Click tracking
+gives analysts click activity to review during an investigation.
+
+![Day 12 Safe Links policy configuration](screenshots/day-12-safe-links-policy.png)
+![Day 12 Safe Links policy configuration](screenshots/day-12-safe-links-policy2.png)
+
+### Day 13 — Anti-Phishing Policy
+
+I enabled spoof protection and added a test user to impersonation
+protection. Spoof protection helps detect messages that forge a sender
+identity. User impersonation protection helps identify messages that
+imitate a protected person, such as someone whose name is used to make
+a phishing email look trustworthy.
+
+![Day 13 Anti-Phishing policy configuration](screenshots/day-13-anti-phishing-policy.png)
+![Day 13 Anti-Phishing policy configuration](screenshots/day-13-anti-phishing-policy2.png)
 
 ## Phishing Simulations
 
