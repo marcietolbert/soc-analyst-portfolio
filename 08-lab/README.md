@@ -4,6 +4,11 @@ This section documents hands-on security training, technical exercises, and prac
 
 The focus is on demonstrating how security telemetry is collected, queried, analyzed, and used to support investigative decisions.
 
+## Lab Projects
+
+- [MyDFIR 30-Day Microsoft SOC Analyst Challenge](microsoft-soc-analyst-challenge/README.md) — In progress. Includes Microsoft Sentinel KQL exercises and Safe Links and Anti-Phishing policy configurations.
+
+
 ## Planned Artifacts
 
 - Lab Environment README
