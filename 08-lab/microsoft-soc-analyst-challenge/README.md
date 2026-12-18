@@ -15,11 +15,15 @@
 
 ### Day 12 — Safe Links Policy
 
-- **What I configured** — I configured a Safe Links policy with click tracking enabled and blocked
+**What I configured**
+
+- I configured a Safe Links policy with click tracking enabled and blocked
 users from continuing to URLs identified as malicious. Click tracking
 gives analysts click activity to review during an investigation.
 
-- **Why it matters** — Click tracking matters because it provides visibility into user interactions
+**Why it matters** 
+
+- Click tracking matters because it provides visibility into user interactions
 with potentially malicious URLs, allowing security teams to assess exposure, determine the scope of
 an incident, and prioritize response actions.
 
@@ -33,13 +37,17 @@ an incident, and prioritize response actions.
 
 ### Day 13 — Anti-Phishing Policy
 
-- **What I configured** — I enabled spoof protection and added a test user to impersonation
+**What I configured**
+
+- I enabled spoof protection and added a test user to impersonation
 protection. Spoof protection helps detect messages that forge a sender
 identity. User impersonation protection helps identify messages that
 imitate a protected person, such as someone whose name is used to make
 a phishing email look trustworthy.
 
-- **Why it matters** — Enabling an anti-phishing policy helps protect users and organizations
+**Why it matters** 
+
+- Enabling an anti-phishing policy helps protect users and organizations
 against common attacker tactics used to gain initial access to an environment, such as spoofing
 and impersonation. While not foolproof, it provides safeguards such as displaying safety tips
 that encourage users to exercise caution, quarantining potentially malicious emails before they
