@@ -61,12 +61,28 @@ organizational resources.
 
 - Conducted a controlled phishing simulation using Microsoft
   Defender for Office 365.
-- Reviewed the simulation report to assess user interaction
-  and identify simulated user compromise.
 - Used KQL in Advanced Hunting to validate delivery of the
   simulated phishing email to the targeted user.
+- Reviewed the simulation report to assess user interaction
+  and identify simulated user compromise
 
-  **Evidence:**
+**Evidence:** 
+
+![Phishing Email](screenshots/day-15-phishing-email.png)
+
+*Simulated phishing email delivered to the targeted user's inbox.*
+
+![Advanced Hunting](screenshots/day-15-advanced-hunting.png)
+
+*KQL query results confirming email delivery.*
+
+![User Compromise](screenshots/day-15-user-compromise.png)
+
+*User-level results showing simulated compromise.*
+
+![Simulation Results](screenshots/day-15-simulation-results.png)
+
+*Microsoft Defender report summarizing the simulation outcome.*
 
 ## Phishing Simulations
 
