@@ -92,6 +92,8 @@ organizational resources.
 
 *Microsoft Defender report summarizing the simulation outcome.*
 
+### Day 16 – Phishing Investigation and Incident Response
+
 ## Phishing Simulations
 
 ## Reports and Reflections
