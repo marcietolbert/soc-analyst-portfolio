@@ -11,7 +11,7 @@
 - **Work completed so far:** Ran a revised query to summarize failed logons
   in the training environment.
 
-## Email Security Policies
+## Email Security and Phishing Protection
 
 ### Day 12 — Safe Links Policy
 
@@ -54,6 +54,19 @@ organizational resources.
 ![Day 13 Anti-Phishing policy configuration](screenshots/day-13-anti-phishing-policy2.png)
 
 *Anti-phishing policy with spoof protection enabled and one test user listed for impersonation protection continued.*
+
+### Day 15 – Phishing Simulation and Advanced Hunting
+
+**Activities completed**
+
+- Conducted a controlled phishing simulation using Microsoft
+  Defender for Office 365.
+- Reviewed the simulation report to assess user interaction
+  and identify simulated user compromise.
+- Used KQL in Advanced Hunting to validate delivery of the
+  simulated phishing email to the targeted user.
+
+  **Evidence:**
 
 ## Phishing Simulations
 
