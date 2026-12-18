@@ -11,18 +11,6 @@
 - **Work completed so far:** Ran a revised query to summarize failed logons
   in the training environment.
 
-## KQL Queries
-
-### Adapting a Failed-Logon Query
-
-- **Task:** Summarize failed logons by account using the available training data.
-- **Steps:** Checked the available tables and fields, revised the sample query,
-  and ran it in Microsoft Sentinel.
-- **What I learned:** A query can fail when its table or field names differ
-  from the schema in the workspace.
-- **What I would do in a SOC:** Check the workspace schema and spot-check
-  raw events before relying on the query's counts for a triage decision.
-
 ## Email Security Policies
 
 ### Day 12 — Safe Links Policy
