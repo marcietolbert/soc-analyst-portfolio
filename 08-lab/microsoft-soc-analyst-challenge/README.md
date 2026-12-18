@@ -36,7 +36,12 @@ with potentially malicious URLs, allowing security teams to assess exposure, det
 an incident, and prioritize response actions.
 
 ![Day 12 Safe Links policy configuration](screenshots/day-12-safe-links-policy.png)
+
+*Safe Links policy with click tracking enabled and click-through to malicious URLs disabled.*
+
 ![Day 12 Safe Links policy configuration](screenshots/day-12-safe-links-policy2.png)
+
+*Safe Links policy with click tracking enabled and click-through to malicious URLs disabled continued.*
 
 ### Day 13 — Anti-Phishing Policy
 
@@ -55,7 +60,12 @@ These protections help reduce the likelihood of credential compromise and unauth
 organizational resources.
 
 ![Day 13 Anti-Phishing policy configuration](screenshots/day-13-anti-phishing-policy.png)
+
+*Anti-phishing policy with spoof protection enabled and one test user listed for impersonation protection.*
+
 ![Day 13 Anti-Phishing policy configuration](screenshots/day-13-anti-phishing-policy2.png)
+
+*Anti-phishing policy with spoof protection enabled and one test user listed for impersonation protection continued.*
 
 ## Phishing Simulations
 
