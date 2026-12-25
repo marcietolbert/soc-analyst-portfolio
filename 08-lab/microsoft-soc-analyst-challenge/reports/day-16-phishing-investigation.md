@@ -30,3 +30,10 @@ actions.
 > has been redacted for public portfolio distribution.
 
 ## Findings
+
+
+## Investigation Summary
+
+On 2026-12-18 at 23:50 UTC, a suspicious inbound email with the subject “Account verification” was received by bob@30daymydfircha.onmicrosoft.com. Identified through Microsoft Defender Threat Explorer, the message impersonated Microsoft Teams Support and instructed the recipient to verify their Microsoft Teams account through an embedded URL directing them to a deceptive credential submission page.
+
+Microsoft Defender classified the message as phishing and spam, citing advanced filtering and user impersonation as detection methods.
