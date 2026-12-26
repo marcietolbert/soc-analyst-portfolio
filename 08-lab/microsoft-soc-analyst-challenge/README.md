@@ -118,6 +118,13 @@ onboarded test virtual machine.*
   functionality and parent-child process relationships to
   interpret observed endpoint activity.
 
+  **Device Timeline Overview**
+
+![Device Timeline](screenshots/day-18-device-timeline.png)
+
+*Microsoft Defender for Endpoint device Timeline displaying
+recorded endpoint activity on the onboarded virtual machine.*
+
 **Event 1 – Certificate Verification**
 
 `svchost.exe` created process `appidcertstorecheck.exe`.
