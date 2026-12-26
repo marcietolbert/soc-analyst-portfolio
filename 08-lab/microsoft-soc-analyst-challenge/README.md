@@ -152,6 +152,29 @@ may be related to routine VM management operations.
 *Process creation event showing bfetoolwin8.exe launching
 conhost.exe.*
 
+### Day 19 – Attack Surface Reduction (ASR) Policy
+
+- Explored endpoint security capabilities within Microsoft Intune.
+- Reviewed available Attack Surface Reduction profiles and
+  configuration options.
+- Created an ASR policy and assigned it to the designated test VM.
+
+**Policy Overview**
+
+Attack Surface Reduction (ASR) policies help reduce endpoint
+exposure to common attack techniques by restricting potentially
+dangerous application and process behaviors. These controls can
+help mitigate threats involving malicious scripts, Office
+applications, credential theft, and unauthorized process execution,
+depending on the rules configured.
+
+**Evidence:**
+
+![ASR Policy](screenshots/day-19-asr-policy.png)
+
+*Attack Surface Reduction policy created in Microsoft Intune
+and assigned to the test virtual machine.*
+
 ## Phishing Simulations
 
 ## Reports and Reflections
