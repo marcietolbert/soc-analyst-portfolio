@@ -43,3 +43,9 @@ Microsoft Defender classified the message as phishing and spam, citing advanced 
 The message claimed to originate from Teams Support but utilized the sender address [Redacted]. Although the sending domain, hotmail[.]com, is a legitimate Microsoft-owned consumer email domain, its use was inconsistent with the message’s claimed identity as official Microsoft Teams Support.
 
 Additionally, the embedded URL directed the recipient to a non-Microsoft domain. The organization does not utilize Microsoft Teams as an employee communication platform, further establishing that the request was inconsistent with normal business operations.
+
+**Social Engineering Analysis**
+
+The message employed brand impersonation, personalization and a security-themed pretext to encourage recipient interaction. By addressing the recipient by name and presenting account verification as a security measure, the message attempted to establish credibility and encourage compliance.
+
+One URL was identified within the message body, directing the recipient to a landing page requesting account credentials.
