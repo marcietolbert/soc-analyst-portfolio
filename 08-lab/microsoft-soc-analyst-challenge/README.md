@@ -106,3 +106,19 @@ organizational resources.
   a concrete way to troubleshoot a query that wouldn't run.
 - **What I want to improve:** Validating query results against raw events
   and explaining what those results mean for an investigation.
+
+  ## Endpoint Security and Monitoring
+
+### Day 17 – Endpoint Onboarding
+
+- Onboarded a test virtual machine to Microsoft Defender for
+  Endpoint using the local script deployment method.
+- Verified successful onboarding through the Defender device
+  inventory.
+
+**Evidence:**
+
+![Endpoint Onboarding](screenshots/day-17-endpoint-onboarding.png)
+
+*Microsoft Defender device inventory showing the successfully
+onboarded test virtual machine.*
