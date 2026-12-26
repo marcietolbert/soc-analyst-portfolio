@@ -110,6 +110,40 @@ organizational resources.
 *Microsoft Defender device inventory showing the successfully
 onboarded test virtual machine.*
 
+### Day 18 – Endpoint Timeline and Process Analysis
+
+- Explored endpoint telemetry using the device Timeline in
+  Microsoft Defender for Endpoint.
+- Examined two process creation events, researching executable
+  functionality and parent-child process relationships to
+  interpret observed endpoint activity.
+
+**Event 1 – Certificate Verification**
+
+`svchost.exe` created process `appidcertstorecheck.exe`.
+
+Research indicates that this activity is associated with
+certificate verification supporting Windows Application
+Identity and AppLocker functionality.
+
+![Certificate Verification](screenshots/day-18-appidcertstorecheck.png)
+
+*Process creation event showing svchost.exe launching
+appidcertstorecheck.exe.*
+
+**Event 2 – Windows Console Host**
+
+`bfetoolwin8.exe` created process `conhost.exe`.
+
+Research suggests that bfetoolwin8.exe is associated with the
+Microsoft Azure VM Agent, while conhost.exe provides console
+functionality for command-line applications. This activity
+may be related to routine VM management operations.
+
+![Console Host Process](screenshots/day-18-conhost-process.png)
+
+*Process creation event showing bfetoolwin8.exe launching
+conhost.exe.*
 
 ## Phishing Simulations
 
