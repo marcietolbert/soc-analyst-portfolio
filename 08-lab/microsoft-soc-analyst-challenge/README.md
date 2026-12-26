@@ -94,20 +94,7 @@ organizational resources.
 
 ### Day 16 – Phishing Investigation and Incident Response
 
-## Phishing Simulations
-
-## Reports and Reflections
-
-## Results So Far
-
-- **What I can do now:** Adapt a sample KQL query to the tables and fields
-  available in my Sentinel workspace.
-- **Most impactful lesson so far:** Checking the available data gave me
-  a concrete way to troubleshoot a query that wouldn't run.
-- **What I want to improve:** Validating query results against raw events
-  and explaining what those results mean for an investigation.
-
-  ## Endpoint Security and Monitoring
+## Endpoint Security and Monitoring
 
 ### Day 17 – Endpoint Onboarding
 
@@ -122,3 +109,17 @@ organizational resources.
 
 *Microsoft Defender device inventory showing the successfully
 onboarded test virtual machine.*
+
+
+## Phishing Simulations
+
+## Reports and Reflections
+
+## Results So Far
+
+- **What I can do now:** Adapt a sample KQL query to the tables and fields
+  available in my Sentinel workspace.
+- **Most impactful lesson so far:** Checking the available data gave me
+  a concrete way to troubleshoot a query that wouldn't run.
+- **What I want to improve:** Validating query results against raw events
+  and explaining what those results mean for an investigation.
