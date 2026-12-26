@@ -37,3 +37,9 @@ actions.
 On 2026-12-18 at 23:50 UTC, a suspicious inbound email with the subject “Account verification” was received by bob@30daymydfircha.onmicrosoft.com. Identified through Microsoft Defender Threat Explorer, the message impersonated Microsoft Teams Support and instructed the recipient to verify their Microsoft Teams account through an embedded URL directing them to a deceptive credential submission page.
 
 Microsoft Defender classified the message as phishing and spam, citing advanced filtering and user impersonation as detection methods.
+
+**Sender Analysis**
+
+The message claimed to originate from Teams Support but utilized the sender address [Redacted]. Although the sending domain, hotmail[.]com, is a legitimate Microsoft-owned consumer email domain, its use was inconsistent with the message’s claimed identity as official Microsoft Teams Support.
+
+Additionally, the embedded URL directed the recipient to a non-Microsoft domain. The organization does not utilize Microsoft Teams as an employee communication platform, further establishing that the request was inconsistent with normal business operations.
