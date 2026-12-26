@@ -31,6 +31,20 @@ actions.
 
 ## Findings
 
+| Field | Details |
+|---|---|
+| Time Received | 2026-12-20 02:11:11 UTC |
+| Recipient(s) | bob@30daymydfircha.onmicrosoft.com |
+| Sender Address | [REDACTED] |
+| Sender Domain | hotmail.com |
+| Subject | Account verification |
+| Sending Mail Server IP | `2a01:111:f403:d406::1` |
+| Embedded URL | `hxxps://templateau[.]com` |
+| Authentication | SPF: Pass, DKIM: Pass, DMARC: Pass |
+| Threat Classification | Phish, Spam |
+| Detection Method | Advanced filter, Impersonation user |
+| Delivery Status | Initially quarantined; administratively released |
+| User Interaction | URL clicked; simulated credential submission |
 
 ## Investigation Summary
 
